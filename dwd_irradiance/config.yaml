@@ -1,0 +1,31 @@
+name: "DWD Irradiance"
+version: "1.0.0"
+slug: "dwd_irradiance"
+description: "Fetches real satellite-measured global irradiance (SIS) from Deutscher Wetterdienst for a fixed location and serves it via a small REST API."
+url: "https://github.com/<DEIN-GITHUB-USER>/ha-dwd-irradiance"
+arch:
+  - aarch64
+  - amd64
+  - armhf
+  - armv7
+  - i386
+init: false
+startup: services
+boot: auto
+hassio_api: false
+homeassistant_api: false
+ports:
+  5050/tcp: 5050
+ports_description:
+  5050/tcp: "HTTP API - GET /irradiance, GET /health"
+options:
+  latitude: 50.5837
+  longitude: 8.6244
+  location_name: "Heuchelheim"
+  fetch_interval_seconds: 900
+schema:
+  latitude: float
+  longitude: float
+  location_name: str
+  fetch_interval_seconds: int(60,3600)
+map: []
