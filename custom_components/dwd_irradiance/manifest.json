@@ -1,0 +1,12 @@
+{
+  "domain": "dwd_irradiance",
+  "name": "DWD Irradiance",
+  "version": "1.0.0",
+  "documentation": "https://github.com/<DEIN-GITHUB-USER>/ha-dwd-irradiance",
+  "issue_tracker": "https://github.com/<DEIN-GITHUB-USER>/ha-dwd-irradiance/issues",
+  "codeowners": ["@<DEIN-GITHUB-USER>"],
+  "config_flow": true,
+  "iot_class": "local_polling",
+  "integration_type": "hub",
+  "requirements": []
+}

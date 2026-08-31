@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "DWD Irradiance verbinden",
+        "description": "Adresse des DWD-Irradiance-Add-ons oder -Containers eintragen.",
+        "data": {
+          "host": "Host / IP-Adresse",
+          "port": "Port",
+          "scan_interval": "Abfrage-Intervall (Sekunden)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen. Läuft der Dienst und ist der Port erreichbar?",
+      "unknown": "Unerwarteter Fehler."
+    },
+    "abort": {
+      "already_configured": "Dieser Host/Port ist bereits konfiguriert."
+    }
+  }
+}
